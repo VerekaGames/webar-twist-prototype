@@ -1,0 +1,4 @@
+
+# Local secrets (AI Gateway key)
+.env.local
+node_modules/
